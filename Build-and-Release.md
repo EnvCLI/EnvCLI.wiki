@@ -1,4 +1,4 @@
-# Contribution / Build / Release
+# How to build / release new versions of EnvCLI.
 
 ## Prerequisites
 
